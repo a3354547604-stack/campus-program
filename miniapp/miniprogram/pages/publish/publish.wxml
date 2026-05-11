@@ -1,0 +1,10 @@
+<navigation-bar title="发布商品" back="{{false}}" color="black" background="#ffffff"></navigation-bar>
+<view class="page form-page">
+  <input placeholder="商品标题" value="{{title}}" data-field="title" bindinput="onInput" />
+  <input placeholder="价格" type="digit" value="{{price}}" data-field="price" bindinput="onInput" />
+  <input placeholder="分类，如 教材/数码/宿舍" value="{{category}}" data-field="category" bindinput="onInput" />
+  <input placeholder="成色，如 almost_new/good/used" value="{{condition}}" data-field="condition" bindinput="onInput" />
+  <input placeholder="交易地点" value="{{location}}" data-field="location" bindinput="onInput" />
+  <textarea placeholder="描述商品细节、配件、购买时间" value="{{description}}" data-field="description" bindinput="onInput" />
+  <button class="primary-button" bindtap="submit">发布</button>
+</view>

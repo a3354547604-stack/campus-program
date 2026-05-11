@@ -1,0 +1,14 @@
+<navigation-bar title="商品详情" back="{{true}}" color="black" background="#ffffff"></navigation-bar>
+<view class="page" wx:if="{{product}}">
+  <view class="hero">
+    <image wx:if="{{product.image_urls.length}}" src="{{product.image_urls[0]}}" mode="aspectFill" />
+    <text wx:else>{{product.category}}</text>
+  </view>
+  <view class="detail">
+    <text class="price">¥{{product.price}}</text>
+    <text class="title">{{product.title}}</text>
+    <text class="meta">{{product.condition}} · {{product.location || '校内面交'}}</text>
+    <text class="desc">{{product.description}}</text>
+    <button class="primary-button" bindtap="startTrade">发起交易</button>
+  </view>
+</view>

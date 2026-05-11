@@ -1,0 +1,16 @@
+.form-page {
+  display: grid;
+  gap: 20rpx;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 22rpx;
+  border-radius: 12rpx;
+  background: #fff;
+}
+
+textarea {
+  min-height: 220rpx;
+}

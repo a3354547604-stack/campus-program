@@ -1,0 +1,16 @@
+<navigation-bar title="我的" back="{{false}}" color="black" background="#ffffff"></navigation-bar>
+<view class="page">
+  <view wx:if="{{user}}" class="profile">
+    <text class="name">{{user.nickname}}</text>
+    <text class="sub">@{{user.username}}</text>
+    <button bindtap="logout">退出登录</button>
+  </view>
+
+  <view wx:else class="login-box">
+    <input placeholder="账号" value="{{username}}" data-field="username" bindinput="onInput" />
+    <input placeholder="密码" password value="{{password}}" data-field="password" bindinput="onInput" />
+    <input placeholder="昵称（注册时使用）" value="{{nickname}}" data-field="nickname" bindinput="onInput" />
+    <button class="primary-button" bindtap="login">登录</button>
+    <button bindtap="register">注册并登录</button>
+  </view>
+</view>

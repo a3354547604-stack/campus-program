@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# FastAPI / SQLite local data
+backend/campus_market.db
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/*.log
+
+# Node / Vue / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/*.tsbuildinfo
+frontend/*.log
+
+# WeChat mini program
+miniapp/node_modules/
+miniapp/miniprogram_npm/
+miniapp/dist/
+miniapp/build/
+miniapp/*.tsbuildinfo
+miniapp/*.log
+miniapp/project.private.config.json
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

@@ -1,0 +1,32 @@
+<navigation-bar title="校园二手" back="{{false}}" color="black" background="#ffffff"></navigation-bar>
+<view class="page">
+  <view class="search">
+    <input value="{{keyword}}" placeholder="搜索教材、数码、生活用品" bindinput="onKeywordInput" confirm-type="search" bindconfirm="onSearch" />
+    <button bindtap="onSearch">搜索</button>
+  </view>
+
+  <view class="quick-cats">
+    <text>教材</text>
+    <text>数码</text>
+    <text>运动</text>
+    <text>宿舍</text>
+  </view>
+
+  <view wx:if="{{loading}}" class="empty">加载中...</view>
+  <view wx:elif="{{products.length === 0}}" class="empty">暂无商品</view>
+  <view wx:else class="grid">
+    <view class="product-card" wx:for="{{products}}" wx:key="id" data-id="{{item.id}}" bindtap="openItem">
+      <view class="cover">
+        <image wx:if="{{item.image_urls.length}}" src="{{item.image_urls[0]}}" mode="aspectFill" />
+        <text wx:else>{{item.category}}</text>
+      </view>
+      <view class="info">
+        <text class="title">{{item.title}}</text>
+        <view class="meta">
+          <text class="price">¥{{item.price}}</text>
+          <text>{{item.condition}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

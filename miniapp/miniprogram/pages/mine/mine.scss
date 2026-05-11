@@ -1,0 +1,23 @@
+.profile,
+.login-box {
+  display: grid;
+  gap: 20rpx;
+  padding: 28rpx;
+  border-radius: 14rpx;
+  background: #fff;
+}
+
+.name {
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.sub {
+  color: #64748b;
+}
+
+input {
+  padding: 22rpx;
+  border-radius: 12rpx;
+  background: #f4f7f8;
+}
